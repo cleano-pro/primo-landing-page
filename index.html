@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Primo — منتجات أصلية بجودة عالية</title>
+  <meta name="description" content="صفحة هبوط لعرض منتجات Primo مع مميزات واضحة وزر تواصل سريع." />
+  <meta name="keywords" content="Primo, براند, منتجات, متجر, صفحة هبوط, Landing Page" />
+  <meta name="theme-color" content="#111111" />
+  <meta property="og:title" content="Primo — منتجات أصلية" />
+  <meta property="og:description" content="تعرّف على منتجاتنا ومميزاتنا وتواصل معنا بسهولة." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_AR" />
+  <link rel="icon" href="images/logo.png" />  
+
+  <!-- ====== CSS ====== -->
+  <style>
+    :root{
+      --brand:#ff7a00; --brand-2:#111111; --bg:#ffffff;
+      --muted:#6b7280; --card:#f8f8f8; --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:"Segoe UI", Arial; background:var(--bg); color:var(--brand-2);}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1100px, 92%);margin:auto}
+
+    header{position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:700}
+    .logo img{width:40px;height:40px;border-radius:10px;object-fit:contain}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    .btn{background:var(--brand);color:#fff;padding:10px 16px;border-radius:12px;font-weight:600;display:inline-flex;align-items:center;gap:8px}
+    .btn:hover{opacity:.92}
+
+    .menu-btn{display:none;background:#fff;border:1px solid #eee;border-radius:12px;padding:8px 12px}
+    @media(max-width:800px){
+      nav ul{display:none}
+      .menu-btn{display:inline-flex}
+      .mobile-menu{display:none;position:absolute;right:4%;left:4%;top:58px;background:#fff;border:1px solid #eee;border-radius:12px;padding:10px}
+      .mobile-menu a{display:block;padding:10px;border-radius:10px}
+      .mobile-menu a:hover{background:#f7f7f7}
+    }
+
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center;padding:34px 0}
+    .hero h1{font-size:40px;line-height:1.2;margin:0}
+    .hero p{color:var(--muted);font-size:18px}
+    .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+    .badge{display:inline-block;background:#ffe9d7;color:#a14400;padding:6px 10px;border-radius:999px;font-size:13px;font-weight:700}
+    .hero-card{background:#fafafa;border:1px solid #eee;padding:16px;border-radius:var(--radius)}
+    @media(max-width:950px){.hero{grid-template-columns:1fr}}
+
+    .section{padding:28px 0}
+    .sec-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:14px}
+    .sec-head h2{margin:0;font-size:28px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:540px){.grid{grid-template-columns:1fr}}
+
+    .card{background:var(--card);border:1px solid #eee;border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+    .card img{aspect-ratio:4/3;object-fit:cover}
+    .card .body{padding:12px}
+    .price{font-weight:800}
+    .muted{color:var(--muted)}
+    .tag{font-size:12px;background:#eef2ff;color:#3730a3;display:inline-block;padding:4px 8px;border-radius:999px}
+    .card .actions{margin-top:auto;display:flex;gap:8px;padding:12px}
+
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .feature{border:1px solid #eee;border-radius:16px;padding:14px;background:#fff}
+    .feature h3{margin:8px 0;font-size:18px}
+    @media(max-width:900px){.features{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:540px){.features{grid-template-columns:1fr}}
+
+    .cta-box{display:flex;align-items:center;justify-content:space-between;gap:14px;background:linear-gradient(90deg,var(--brand), #ffab66);color:#111;border-radius:16px;padding:18px;border:1px solid #ffa76a}
+    .cta-box .btn{background:#111}
+    .cta-box p{margin:0}
+    @media(max-width:700px){.cta-box{flex-direction:column;align-items:stretch}}
+
+    footer{padding:24px 0;margin-top:20px;border-top:1px solid #eee;color:#656565;font-size:14px}
+    .fade{animation:fade .6s ease}
+    @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  </style>
+</head>
+
+<body>
+  <!-- ====== Header ====== -->
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#">
+        <img src="https://images.unsplash.com/photo-1511556820780-d912e42b4980?w=200&auto=format&fit=crop&q=60" alt="Primo Logo">
+        <span>Primo</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#products">المنتجات</a></li>
+          <li><a href="#features">المميزات</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </nav>
+      <button id="menu" class="menu-btn">☰</button>
+      <div id="mobileMenu" class="mobile-menu">
+        <a href="#products">المنتجات</a>
+        <a href="#features">المميزات</a>
+        <a href="#contact">تواصل</a>
+      </div>
+      <a class="btn" href="#contact">اطلب الآن</a>
+    </div>
+  </header>
+
+  <!-- ====== Hero ====== -->
+  <main>
+    <section class="container hero fade">
+      <div>
+        <span class="badge">جديد — تشكيلة الموسم</span>
+        <h1>منتجات أصلية بتصميم حديث وجودة عالية</h1>
+        <p>نص تمهيدي قصير يشرح قيمة البراند ولماذا منتجاته مختلفة.</p>
+        <div class="cta">
+          <a class="btn" href="#products">استكشف المنتجات</a>
+          <a class="btn" style="background:#111" href="#features">ليش نختارنا؟</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=1200&auto=format&fit=crop&q=60" alt="منتجات Primo">
+      </div>
+    </section>
+
+    <!-- ====== Products ====== -->
+    <section id="products" class="container section fade">
+      <div class="sec-head">
+        <h2>منتجاتنا</h2>
+        <a class="btn" href="#contact">اطلب/تواصل</a>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1627384113743-6bd5a479fffd?w=1200&auto=format&fit=crop&q=60" alt="منتج 1" />
+          <div class="body">
+            <div class="tag">متوفر الآن</div>
+            <h3>اسم المنتج 1</h3>
+            <p class="muted">وصف مختصر للمنتج.</p>
+            <div class="price">$39</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1575330933415-cea1e7ce53eb?w=1200&auto=format&fit=crop&q=60" alt="منتج 2" />
+          <div class="body">
+            <div class="tag">عرض خاص</div>
+            <h3>اسم المنتج 2</h3>
+            <p class="muted">سطر تعريفي سريع.</p>
+            <div class="price">$29</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1627384113710-424c9181ebbb?w=1200&auto=format&fit=crop&q=60" alt="منتج 3" />
+          <div class="body">
+            <div class="tag">الأكثر مبيعًا</div>
+            <h3>اسم المنتج 3</h3>
+            <p class="muted">جملة موجزة توضّح التميّز.</p>
+            <div class="price">$49</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====== Features ====== -->
+    <section id="features" class="container section fade">
+      <div class="sec-head"><h2>ليش تختار Primo؟</h2></div>
+      <div class="features">
+        <div class="feature"><div class="tag">خامات ممتازة</div><h3>جودة تدوم</h3><p class="muted">اختبار جودة لكل منتج قبل الشحن.</p></div>
+        <div class="feature"><div class="tag">تسليم سريع</div><h3>شحن موثوق</h3><p class="muted">توصيل سريع وخيارات دفع عند الاستلام.</p></div>
+        <div class="feature"><div class="tag">دعم فعّال</div><h3>خدمة عملاء</h3><p class="muted">نرد خلال 24 ساعة عبر واتساب أو البريد.</p></div>
+      </div>
+    </section>
+
+    <!-- ====== Contact ====== -->
+    <section id="contact" class="container section fade">
+      <div class="cta-box">
+        <div><h2>جاهز تطلب؟</h2><p>تواصل ويانا مباشرة عبر واتساب أو إيميل.</p></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn" href="https://wa.me/9647800000000" target="_blank">واتساب</a>
+          <a class="btn" href="mailto:brand@example.com">إيميل</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== Footer ====== -->
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+      <small>© <span id="y"></span> Primo. جميع الحقوق محفوظة.</small>
+      <small>العنوان: بغداد — البريد: brand@example.com</small>
+    </div>
+  </footer>
+
+  <!-- ====== JavaScript ====== -->
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+    const menuBtn = document.getElementById('menu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if(menuBtn){
+      menuBtn.addEventListener('click',()=>{
+        const open = mobileMenu.style.display === 'block';
+        mobileMenu.style.display = open ? 'none' : 'block';
+      });
+    }
+  </script>
+</body>
+</html>
